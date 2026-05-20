@@ -12,6 +12,78 @@ body {
     justify-content: center;
     align-items: center;
     padding: 20px;
+    transition: background 0.3s ease;
+}
+
+/* Dark Theme Styles */
+body.dark-theme {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+body.dark-theme .card {
+    background: #0f3460;
+    color: #e8e8e8;
+}
+
+body.dark-theme .greeting {
+    color: #4fc3f7;
+}
+
+body.dark-theme .message {
+    color: #b0b0b0;
+}
+
+body.dark-theme .info-box {
+    background: linear-gradient(135deg, #1a1a2e 0%, #243447 100%);
+}
+
+body.dark-theme .info-box h2 {
+    color: #4fc3f7;
+}
+
+body.dark-theme .info-box li {
+    color: #d0d0d0;
+}
+
+body.dark-theme .info-box li:before {
+    color: #4fc3f7;
+}
+
+body.dark-theme .footer p {
+    color: #4fc3f7;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8em;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.theme-toggle:active {
+    transform: scale(0.95);
+}
+
+body.dark-theme .theme-toggle {
+    background: #0f3460;
 }
 
 .container {
